@@ -242,7 +242,11 @@ Switch      EINT0        countdown
 
 The circuit diagram illustrates the hardware connections between the LPC2148 microcontroller and the peripheral components used in the AquaGuardian system.
 
-**Circuit Diagram:**
+## Circuit Diagram
+
+![AquaGuardian Circuit Diagram](https://github.com/jnaneswarakalyan/AquaGuardian/raw/main/Images/Circuit_diagram.jpg)
+
+
 
 **Figure 1 — Supplied AquaGuardian Circuit / Proteus Reference Diagram.**
 
@@ -250,13 +254,18 @@ The circuit diagram illustrates the hardware connections between the LPC2148 mic
 
 ## 4.3 Supplied Logical-Flow / Block-Flow Diagram
 
-The project documentation also contains a complete logical-flow illustration.
+The project documentation also contains a complete logical-flow illustration of the AquaGuardian system.
 
-**Figure 2 — AquaGuardian Logical-Flow Diagram**
+### Logical Flow Diagram
 
-![AquaGuardian Logical Flow Diagram](images/logical_flow.png)
+![AquaGuardian Logical Flow Diagram](https://github.com/jnaneswarakalyan/AquaGuardian/raw/main/Images/Block_diagram.jpg)
 
-> **Note:** Upload your logical-flow diagram into the `images` folder and name it `logical_flow.png`. Update the image path if your filename is different.
+**Figure: AquaGuardian Logical Flow Diagram**
+**Figure 2 — Supplied AquaGuardian logical-flow diagram.**
+
+> The supplied logical-flow graphic is useful as a system-design artifact. Some labels describe design intent that is broader than the current firmware implementation. For release documentation, the executable firmware remains the source of truth for actual behavior.
+
+![AquaGuardian Logical Flow](https://github.com/jnaneswarakalyan/AquaGuardian/raw/main/Images/logical_flow.jpg)
 
 ## 4.4 Hardware Design Principles
 
